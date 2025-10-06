@@ -1,1 +1,0 @@
-select * from analytics_eng.fct_sales
