@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "analytics_eng"."main_RAW"."produits" (id_produit integer,nom_produit text,categorie text)
+  ;
+    -- dbt seed --
+    
+          COPY "analytics_eng"."main_RAW"."produits" FROM 'C:\Users\Van Crepin\Desktop\Projet_CATGroup\use_case_analytics_eng\data\produits.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

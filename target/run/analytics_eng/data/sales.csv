@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "analytics_eng"."main_RAW"."sales" (id_vente integer,date_vente text,id_client integer,id_produit integer,quantite integer,prix_unitaire float8,pays text)
+  ;
+    -- dbt seed --
+    
+          COPY "analytics_eng"."main_RAW"."sales" FROM 'C:\Users\Van Crepin\Desktop\Projet_CATGroup\use_case_analytics_eng\data\sales.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
